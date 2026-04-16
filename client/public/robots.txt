@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /login
+Disallow: /register
+Disallow: /reset-password
+Disallow: /profile
+Disallow: /bookings
+Disallow: /notifications
+
+Sitemap: https://www.trevos.in/sitemap.xml
